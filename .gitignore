@@ -1,0 +1,12 @@
+# Java / Spring
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Node / React
+node_modules/
+dist/
+.env
